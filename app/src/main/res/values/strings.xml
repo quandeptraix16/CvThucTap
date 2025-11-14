@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">App Quản Lí</string>
+    <string name="m_t_chi_ti_t">Mô tả chi tiết</string>
+    <string name="th_m_v_o_gi_h_ng">Thêm vào giỏ hàng</string>
+    <string name="gi_25000000">Giá : 25000000Đ</string>
+    <string name="t_n_s_n_ph_m">Tên sản phẩm</string>
+    <string name="ng_nh_p">Đăng nhập</string>
+</resources>

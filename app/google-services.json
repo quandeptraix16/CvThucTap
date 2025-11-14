@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "306867780207",
+    "project_id": "appbandienthoai-80c1e",
+    "storage_bucket": "appbandienthoai-80c1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306867780207:android:4128b9622c171bd0c36b9a",
+        "android_client_info": {
+          "package_name": "com.example.manager.appbandienthoai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUtOpxxG84LHrtItTpkWOrVOC7pHgCqy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
